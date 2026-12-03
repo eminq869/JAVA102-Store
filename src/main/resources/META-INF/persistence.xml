@@ -1,0 +1,31 @@
+  <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+  <persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_2.xsd"
+               version="3.2">
+    <persistence-unit name="default">
+      <properties>
+        <!-- Database connection -->
+        <property name="jakarta.persistence.jdbc.driver"
+                  value="com.microsoft.sqlserver.jdbc.SQLServerDriver"/>
+
+        <property name="jakarta.persistence.jdbc.url"
+                  value="jdbc:sqlserver://localhost:1433;databaseName=du_an;encrypt=true;trustServerCertificate=true;loginTimeout=30;"/>
+
+        <property name="jakarta.persistence.jdbc.user" value="sa"/>
+        <property name="jakarta.persistence.jdbc.password" value="123"/>
+
+        <!-- Hibernate -->
+        <property name="hibernate.show_sql" value="true"/>
+        <property name="hibernate.format_sql" value="true"/>
+
+        <!-- Create database tables -->
+        <property name="jakarta.persistence.schema-generation.database.action"
+                  value="drop-and-create"/>
+
+        <!-- Load SQL script -->
+        <property name="jakarta.persistence.sql-load-script-source"
+                  value="create.sql"/>
+      </properties>
+    </persistence-unit>
+  </persistence>
