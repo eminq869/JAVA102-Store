@@ -1,0 +1,6 @@
+<%@ include file="_layout.jspf" %>
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<div class="section-heading"><div><h2>Bán hàng tại quầy</h2><p class="muted">Chọn sản phẩm Jeans và tạo hóa đơn mới</p></div><span class="status-pill">● Đang bán hàng</span></div>
+<div class="pos-layout"><section class="panel"><div class="toolbar"><input class="search" placeholder="Tìm tên sản phẩm / mã sản phẩm..."><select><option>Tất cả thương hiệu</option></select></div><div class="empty-products"><div class="empty-symbol">▤</div><h3>Danh sách sản phẩm</h3><p>Chưa tải sản phẩm từ cơ sở dữ liệu.</p><a class="btn btn-primary" href="${pageContext.request.contextPath}/products">Quản lý sản phẩm</a></div></section>
+    <aside class="panel cart"><h3>Giỏ hàng <span class="muted">#MỚI</span></h3><div class="cart-empty">Giỏ hàng đang trống<br><small>Chọn sản phẩm để bắt đầu</small></div><label>Voucher</label><input placeholder="Nhập mã voucher"><div class="total-line"><span>Tạm tính</span><b>0 ₫</b></div><div class="total-line"><span>Giảm giá</span><b>0 ₫</b></div><div class="grand-total"><span>Tổng thanh toán</span><strong>0 ₫</strong></div><button class="btn btn-primary full" disabled>Thanh toán</button></aside></div>
+<%@ include file="_footer.jspf" %>
