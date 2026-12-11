@@ -13,7 +13,7 @@ import java.util.Map;
 
 @WebServlet(urlPatterns = {
         "/dashboard", "/pos", "/products", "/variants",
-        "/employees", "/invoices", "/vouchers",
+        "/employees", "/vouchers",
         "/product-form", "/variant-form"
 })
 public class PageServlet extends HttpServlet {

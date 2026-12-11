@@ -6,9 +6,9 @@ import java.util.*;
 public class ProductDAO {
 
     private static final String URL =
-            "jdbc:sqlserver://localhost:1433;databaseName=du_an;encrypt=true;trustServerCertificate=true";
+            "jdbc:sqlserver://127.0.0.1:55587;databaseName=du_an;encrypt=true;trustServerCertificate=true";
     private static final String USER = "sa";
-    private static final String PASS = "123456"; // ← đổi mật khẩu
+    private static final String PASS = "123"; // ← đổi mật khẩu
 
     private Connection getConn() throws Exception {
         Class.forName("com.microsoft.sqlserver.jdbc.SQLServerDriver");
